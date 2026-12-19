@@ -1,16 +1,28 @@
-## Hi there 👋
+# Ahmed Youssef
 
-<!--
-**Ahmadje/Ahmadje** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior QA Automation Engineer | SDET**
 
-Here are some ideas to get you started:
+QA automation engineer with 5+ years of experience building reliable, maintainable test automation for web, mobile, and API products. Currently at **Nortal** (HRDF client) in Riyadh, Saudi Arabia; previously at **Vodafone**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Design end-to-end automation frameworks and test strategies for complex, enterprise-scale systems
+- Build fast, stable UI and API test suites integrated into CI/CD pipelines
+- Apply AI-assisted testing, including LLM agents for CI failure triage, to cut investigation time and flaky-test noise
+
+## Tech stack
+
+- **UI / E2E:** Playwright (TypeScript), Java with Cucumber (BDD)
+- **API:** REST Assured
+- **Mobile:** Appium
+- **Performance:** k6, JMeter
+- **CI/CD & tooling:** GitLab CI, Jenkins
+
+## Open to work
+
+I'm open to **freelance and part-time QA automation work** — framework setup, Playwright migration, API testing, and CI test integration.
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/ahmadjoe
+- Location: Riyadh, Saudi Arabia
