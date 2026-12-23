@@ -40,7 +40,3 @@ I design end-to-end automation frameworks and test strategies for complex, enter
 ## Languages
 
 Arabic • English
-
----
-
-Open to conversations about senior QA automation / SDET work and AI-driven quality engineering.
